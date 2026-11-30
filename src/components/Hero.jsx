@@ -31,7 +31,7 @@ export function Hero() {
     <section className="relative overflow-hidden pt-32 md:pt-40">
       <div className="market-grid pointer-events-none absolute inset-0 opacity-60" aria-hidden="true" />
       <div className="gold-glow pointer-events-none absolute top-10 -left-10 h-[28rem] w-[28rem]" aria-hidden="true" />
-      <Container className="relative grid items-end gap-12 pb-14 lg:grid-cols-12 lg:pb-20">
+      <Container className="relative grid items-center gap-12 pb-14 lg:grid-cols-12 lg:pb-20">
         <Reveal className="lg:col-span-7">
           <p className="eyebrow">Forex education · New York session</p>
           <h1 className="mt-6 text-[2.7rem] leading-[0.92] text-white uppercase sm:text-6xl lg:text-[3.35rem] xl:text-[3.55rem]">

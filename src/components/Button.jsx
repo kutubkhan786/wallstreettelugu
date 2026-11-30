@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
 
 const styles = {
-  primary: "bg-gold text-ink hover:bg-gold-soft",
-  ghost: "border border-white/30 text-white hover:border-gold/70",
+  primary: "btn-flash rounded-full bg-[#F5C400] font-bold text-ink hover:bg-[#FFE14A]",
+  ghost: "rounded-full border border-white/30 text-white hover:border-[#F5C400] hover:text-[#F5C400]",
 };
 
 export function Button({

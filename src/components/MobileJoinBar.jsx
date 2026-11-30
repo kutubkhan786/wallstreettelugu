@@ -11,7 +11,7 @@ export function MobileJoinBar() {
         href={site.telegram}
         target="_blank"
         rel="noreferrer"
-        className="block bg-gold py-3 text-center text-[12px] font-semibold tracking-[0.16em] text-ink uppercase"
+        className="btn-flash block rounded-full bg-[#F5C400] py-3 text-center text-[12px] font-bold tracking-[0.16em] text-ink uppercase"
       >
         Join free Telegram
       </a>

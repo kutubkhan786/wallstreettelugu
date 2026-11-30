@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#10151D"/>
+  <rect x="28" y="28" width="744" height="944" fill="none" stroke="#D6AE62" stroke-opacity="0.55"/>
+  <path d="M28 92 V28 H92" fill="none" stroke="#F2D49A" stroke-opacity="0.8"/>
+  <path d="M772 908 V972 H708" fill="none" stroke="#F2D49A" stroke-opacity="0.8"/>
+  <text x="400" y="484" text-anchor="middle" fill="#D6AE62" font-family="Arial, sans-serif" font-size="22" letter-spacing="5">CLIENT PHOTOGRAPH</text>
+  <text x="400" y="524" text-anchor="middle" fill="#A7B0BD" font-family="Arial, sans-serif" font-size="16">Hero portrait placeholder</text>
+</svg>

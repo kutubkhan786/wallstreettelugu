@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { NavLink, useLocation } from "react-router-dom";
+import { NavLink, Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { nav, site } from "../data/site";
 import { Button } from "./Button";
@@ -37,6 +37,16 @@ export function Navbar() {
   return (
     <>
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-ink/85 backdrop-blur-md">
+      <Link
+        to="/contact"
+        className="flex h-7 items-center justify-center gap-x-3 bg-[#E10600] px-4 text-center text-[10px] font-semibold tracking-[0.14em] text-white uppercase"
+      >
+        <span>Onboarding offer</span>
+        <span className="hidden font-medium tracking-[0.04em] normal-case sm:inline">
+          Book this month and join at a reduced rate
+        </span>
+        <span className="underline decoration-white/50 underline-offset-2">Book now</span>
+      </Link>
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-5 md:h-[4.5rem] md:px-8">
         <Logo />
         <nav className="hidden items-center gap-3 lg:flex" aria-label="Primary">
@@ -68,7 +78,7 @@ export function Navbar() {
     {open && (
       <nav
         id="mobile-nav"
-        className="fixed inset-x-0 bottom-0 top-16 z-[45] overflow-y-auto bg-ink px-6 py-8 lg:hidden"
+        className="fixed inset-x-0 bottom-0 top-[5.75rem] z-[45] overflow-y-auto bg-ink px-6 py-8 md:top-[6.25rem] lg:hidden"
         aria-label="Mobile"
       >
           <ul className="space-y-2">

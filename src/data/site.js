@@ -7,6 +7,7 @@ export const site = {
   telegram: "https://t.me/+lugnh0D181NjYmY1",
   youtube: "https://youtube.com/@wallstreet_telugu1",
   instagram: "https://www.instagram.com/wallstreet_telugu1",
+  calendly: "https://calendly.com/kutubmerchant598/client-onboarding",
 };
 
 export const nav = [

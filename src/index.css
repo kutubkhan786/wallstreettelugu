@@ -13,7 +13,7 @@
 }
 
 html {
-  scroll-padding-top: 5.5rem;
+  scroll-padding-top: 7.5rem;
   color-scheme: dark;
 }
 
@@ -167,6 +167,14 @@ a {
   100% {
     transform: translateX(420%);
   }
+}
+
+.calendly-frame,
+.calendly-frame .calendly-inline-widget,
+.calendly-frame iframe {
+  width: 100% !important;
+  height: 1180px !important;
+  min-height: 1180px !important;
 }
 
 .prose-wst {

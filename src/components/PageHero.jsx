@@ -2,7 +2,7 @@ import { Container } from "./Container";
 
 export function PageHero({ eyebrow, title, lede }) {
   return (
-    <section className="relative overflow-hidden border-b border-white/10 pt-28 pb-16 md:pt-36 md:pb-20">
+    <section className="relative overflow-hidden border-b border-white/10 pt-36 pb-16 md:pt-44 md:pb-20">
       <div className="market-grid pointer-events-none absolute inset-0 opacity-50" aria-hidden="true" />
       <div className="gold-glow pointer-events-none absolute -left-24 top-0 h-72 w-72" aria-hidden="true" />
       <Container className="relative">

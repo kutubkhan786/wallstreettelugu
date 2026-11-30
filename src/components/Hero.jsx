@@ -28,7 +28,7 @@ export function Hero() {
   }, []);
 
   return (
-    <section className="relative overflow-hidden pt-24 md:pt-28">
+    <section className="relative overflow-hidden pt-32 md:pt-40">
       <div className="market-grid pointer-events-none absolute inset-0 opacity-60" aria-hidden="true" />
       <div className="gold-glow pointer-events-none absolute top-10 -left-10 h-[28rem] w-[28rem]" aria-hidden="true" />
       <Container className="relative grid items-end gap-12 pb-14 lg:grid-cols-12 lg:pb-20">

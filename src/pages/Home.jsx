@@ -2,7 +2,6 @@ import { AboutSection } from "../components/AboutSection";
 import { CopyTrading } from "../components/CopyTrading";
 import { EducationSection } from "../components/EducationSection";
 import { Hero } from "../components/Hero";
-import { LeadForm } from "../components/LeadForm";
 import { PerformanceDashboard } from "../components/PerformanceDashboard";
 import { ServicesSection } from "../components/ServicesSection";
 import { SocialMedia } from "../components/SocialMedia";
@@ -30,7 +29,6 @@ export default function Home() {
       <PerformanceDashboard />
       <Testimonials />
       <EducationSection />
-      <LeadForm />
     </>
   );
 }

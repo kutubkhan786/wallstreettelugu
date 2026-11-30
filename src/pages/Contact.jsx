@@ -1,4 +1,5 @@
 import { LeadForm } from "../components/LeadForm";
+import { CalendlyEmbed } from "../components/CalendlyEmbed";
 import { PageHero } from "../components/PageHero";
 import { InstagramIcon, TelegramIcon, YoutubeIcon } from "../components/BrandIcons";
 import { Container } from "../components/Container";
@@ -26,8 +27,9 @@ export default function Contact() {
       <PageHero
         eyebrow="Contact"
         title="Your trading journey starts with the right connection."
-        lede="The free Telegram community is open. Send a note if you want to talk about VIP, copy trading, or education."
+        lede="The free Telegram community is open. Choose an onboarding time, or send a note about VIP, copy trading, or education."
       />
+      <CalendlyEmbed />
       <LeadForm intro={false} />
       <section className="pb-20">
         <Container>

@@ -27,7 +27,7 @@ export default function Article() {
   const related = articles.filter((item) => item.slug !== article.slug).slice(0, 3);
 
   return (
-    <article className="pt-28 pb-20 md:pt-36">
+    <article className="pt-36 pb-20 md:pt-44">
       <Container>
         <p className="eyebrow">
           {article.level} · {article.minutes} min read
